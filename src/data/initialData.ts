@@ -1,0 +1,100 @@
+import type { Book, BorrowRecord, Category } from '../types'
+
+export const initialCategories: Category[] = [
+  { id: 'cat-1', name: 'Computer Science', description: 'Programming, databases, and software engineering' },
+  { id: 'cat-2', name: 'Mathematics', description: 'Algebra, calculus, and applied mathematics' },
+  { id: 'cat-3', name: 'Literature', description: 'Fiction, poetry, and classic novels' },
+  { id: 'cat-4', name: 'Science', description: 'Physics, chemistry, and biology' },
+]
+
+export const initialBooks: Book[] = [
+  {
+    id: 'book-1',
+    title: 'Database Systems',
+    author: 'Elmasri',
+    status: 'Available',
+    categoryId: 'cat-1',
+    isbn: '978-0133970777',
+    publishedYear: 2015,
+    description: 'A comprehensive introduction to database management systems, covering relational models, SQL, and design principles.',
+  },
+  {
+    id: 'book-2',
+    title: 'Clean Code',
+    author: 'Robert C. Martin',
+    status: 'Borrowed',
+    categoryId: 'cat-1',
+    isbn: '978-0132350884',
+    publishedYear: 2008,
+    description: 'A handbook of agile software craftsmanship with practical advice for writing readable and maintainable code.',
+  },
+  {
+    id: 'book-3',
+    title: 'Introduction to Algorithms',
+    author: 'Cormen',
+    status: 'Available',
+    categoryId: 'cat-1',
+    isbn: '978-0262046305',
+    publishedYear: 2022,
+    description: 'The definitive guide to algorithms used in computer science, from sorting to graph theory.',
+  },
+  {
+    id: 'book-4',
+    title: 'Calculus: Early Transcendentals',
+    author: 'Stewart',
+    status: 'Available',
+    categoryId: 'cat-2',
+    isbn: '978-1285741550',
+    publishedYear: 2015,
+    description: 'A widely used calculus textbook covering limits, derivatives, integrals, and series.',
+  },
+  {
+    id: 'book-5',
+    title: '1984',
+    author: 'George Orwell',
+    status: 'Reserved',
+    categoryId: 'cat-3',
+    isbn: '978-0451524935',
+    publishedYear: 1949,
+    description: 'A dystopian novel exploring totalitarianism, surveillance, and the power of language.',
+  },
+  {
+    id: 'book-6',
+    title: 'A Brief History of Time',
+    author: 'Stephen Hawking',
+    status: 'Available',
+    categoryId: 'cat-4',
+    isbn: '978-0553380163',
+    publishedYear: 1988,
+    description: 'An accessible exploration of cosmology, black holes, and the nature of the universe.',
+  },
+]
+
+export const initialBorrowHistory: BorrowRecord[] = [
+  {
+    id: 'borrow-1',
+    bookId: 'book-2',
+    bookTitle: 'Clean Code',
+    borrowerName: 'Ahmed Hassan',
+    borrowDate: '2026-05-01',
+    status: 'Active',
+  },
+  {
+    id: 'borrow-2',
+    bookId: 'book-1',
+    bookTitle: 'Database Systems',
+    borrowerName: 'Sara Ali',
+    borrowDate: '2026-03-10',
+    returnDate: '2026-04-05',
+    status: 'Returned',
+  },
+  {
+    id: 'borrow-3',
+    bookId: 'book-6',
+    bookTitle: 'A Brief History of Time',
+    borrowerName: 'Omar Khalil',
+    borrowDate: '2026-02-15',
+    returnDate: '2026-03-01',
+    status: 'Returned',
+  },
+]
